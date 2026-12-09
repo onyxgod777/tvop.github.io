@@ -1117,7 +1117,6 @@ body .md-tabs {
 .md-typeset .MathJax_CHTML,
 .md-typeset mjx-container {
   color: var(--w-base) !important;
-  font-size: 100% !important;
 }
 
 /* ── 16. Custom content blocks ────────────────────────────────────────── */
