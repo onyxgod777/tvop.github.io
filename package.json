@@ -1,0 +1,8 @@
+{
+  "name": "golden-pi-wiki-build",
+  "private": true,
+  "description": "Build-time KaTeX renderer for the Golden Pi Wiki (no runtime JS math).",
+  "dependencies": {
+    "katex": "0.19.1"
+  }
+}

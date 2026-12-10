@@ -24,12 +24,11 @@ theme:
 
 extra_css:
   - assets/stylesheets/wiki.css
+  - assets/stylesheets/katex.min.css
 
 extra_javascript:
   - assets/javascripts/translate.js
   - assets/javascripts/desmos-facade.js
-  - assets/javascripts/mathjax.js
-  - assets/javascripts/mathjax/tex-mml-chtml.js
 
 extra:
   social:
@@ -46,6 +45,7 @@ extra:
 
 hooks:
   - hooks/comments.py
+  - hooks/katex_render.py
 
 plugins:
   - search
