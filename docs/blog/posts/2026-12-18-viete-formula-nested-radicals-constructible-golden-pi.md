@@ -138,6 +138,24 @@ and the reciprocal identity
 1/π̂ = √φ/4 = 0.3180049124,     π̂² = 16/φ = 9.8885438200
 ```
 
+## The Recursion Itself
+
+Strip the formula to its engine. Every factor is $2/\sqrt{a_k}$, where the $a_k$ obey the single recurrence
+
+$$
+a_0 = 0, \qquad a_{k+1} = \sqrt{\,2 + a_k\,} .
+$$
+
+So $a_1 = \sqrt2$, $a_2 = \sqrt{2+\sqrt2}$, and so on, each step wrapping the previous one in "square root of two plus …". The sequence climbs monotonically toward the fixed point of $f(x)=\sqrt{2+x}$, which is the solution of $x = \sqrt{2+x}$, namely $x = 2$:
+
+$$
+\sqrt{2+\sqrt{2+\sqrt{2+\cdots}}} \;=\; 2 .
+$$
+
+This is why the product does not collapse to zero even though each factor is a hair above $1$: as $a_k \to 2$, the factor $2/a_k \to 1$, and the factors approach $1$ *fast enough* that their infinite product converges to the finite number $\pi/2$. The $n$-th factor overshoots $1$ by roughly $1/2^{n}$, and the telescoping of those tiny surpluses is exactly the $\pi/2$ that accumulates — the same balance by which $2\cdot\tfrac12\cdot\tfrac43\cdot\tfrac34\cdots$ hovers near a finite limit while the individual terms never reach it.
+
+The point bears repeating because it is the whole difference from the golden case. The recurrence $a_{k+1}=\sqrt{2+a_k}$ needs infinitely many steps to reach its fixed point $2$, and $\pi$ needs infinitely many factors. The golden ratio's nested radical, $\sqrt{1+\sqrt{1+\cdots}}$, also needs infinitely many steps to reach its fixed point $\varphi$ — but $\varphi$ is *also* given in one finite step, $(1+\sqrt5)/2$. Viète's $\pi$ has no such finite step. That asymmetry, not the size of the digit gap, is where the two constants genuinely differ.
+
 ## What Golden Pi Changes
 
 The contrast, then, is this. Viète's product builds the conventional constant $\pi$ as a limit of infinitely many nested radicals of **2** — each factor constructible, the limit transcendental, escaping every finite field. Golden π is a *single* nested radical of **5**, constructible in two steps, with no limit involved at all. The two numbers are distinct:
