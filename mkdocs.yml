@@ -44,7 +44,6 @@ extra:
     property: G-6WNFQTNH7F
 
 hooks:
-  - hooks/comments.py
   - hooks/katex_render.py
 
 plugins:
