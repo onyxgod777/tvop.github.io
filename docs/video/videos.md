@@ -20,6 +20,8 @@ Golden Pi video content — proofs, visualizations, and explorations.
 - [The TRUE value of Pi — Joe Breen Math](https://www.youtube.com/watch?v=U25egrXLU2w)
 - [C. Baikouzis — Pi and the Golden Ratio](https://www.youtube.com/@c.baikouzis1095)
 - [Harry Lear — measuring Pi with Pi Tapes](https://www.youtube.com/@harrylear4007)
+- [Golden π = 4/√φ and the 432 Hz Connection](https://www.youtube.com/watch?v=eYpv1zHj9fg)
+- [Why 6/π² Is the Odds Two Random Integers Share No Factor](https://www.youtube.com/watch?v=wu0CEuwnnBU)
 
 ## Interactive Tools
 
