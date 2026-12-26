@@ -1,0 +1,46 @@
+/* Alpha scale — every token is an integer multiple of 4/√φ.
+ *
+ * 4/√φ ≈ 3.144605511029693 is irrational, so no nonzero integer multiple is a
+ * whole number of pixels. The property therefore belongs to the token layer —
+ * values are *declared* as n × var(--alpha) — not to the rendered pixel grid:
+ * engines snap to their own layout units (Blink 1/64 px, Gecko 1/60 app units),
+ * so a declared 12.5784px can be used as 12.578125px. Nothing here should be
+ * rounded to an integer, and docs should say "declared as multiples of α".
+ *
+ * The token set is sparse by design (2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 32,
+ * 48, 64, 96, 128, 256, 350, 384); u7, u9 and similar lookups are intentionally
+ * absent. Ceiling for layout measures is 384u ≈ 1207.5px (350u ≈ 1100.6px).
+ *
+ * The claim is scoped to the container width; inner gutters, padding and hairlines
+ * stay integer px and are not covered by the scale.
+ *
+ * Deliberate exceptions (not expressible as n × α):
+ *   - 1px hairlines / borders
+ *   - intrinsic image and SVG dimensions
+ *   - viewport units (vw/vh) and min/max clamps
+ */
+
+:root {
+  --alpha: 3.144605511029693px;
+  --u: var(--alpha);
+
+  --u2: calc(2 * var(--u));
+  --u3: calc(3 * var(--u));
+  --u4: calc(4 * var(--u));
+  --u5: calc(5 * var(--u));
+  --u6: calc(6 * var(--u));
+  --u8: calc(8 * var(--u));
+  --u10: calc(10 * var(--u));
+  --u12: calc(12 * var(--u));
+  --u16: calc(16 * var(--u));
+  --u20: calc(20 * var(--u));
+  --u24: calc(24 * var(--u));
+  --u32: calc(32 * var(--u));
+  --u48: calc(48 * var(--u));
+  --u64: calc(64 * var(--u));
+  --u96: calc(96 * var(--u));
+  --u128: calc(128 * var(--u));
+  --u256: calc(256 * var(--u));
+  --u350: calc(350 * var(--u));
+  --u384: calc(384 * var(--u));
+}

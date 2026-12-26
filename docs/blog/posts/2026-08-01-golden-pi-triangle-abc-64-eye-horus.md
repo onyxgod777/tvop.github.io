@@ -1,7 +1,7 @@
 ---
 title: "The Golden Pi Triangle: How abc = 64 Completes the Eye of Horus"
 date: 2026-08-01
-description: "Construct a right triangle with legs a = Golden Pi (4/√φ) and b = 4, and hypotenuse c = √(a²+b²). The product abc resolves to exactly 64 = 2⁶. The three sides form a golden geometric progression {a, a√φ, aφ}, and the triangle's complement angle reproduces the Great Pyramid's 51.84° face slope to within an arcminute — supplying exactly the 1/64 that the Eye of Horus fractions leave missing."
+description: "Construct a right triangle with legs a = Golden Pi (4/√φ) and b = 4, and hypotenuse c = √(a²+b²). The product abc resolves to exactly 64 = 2⁶. The three sides form a golden geometric progression {a, a√φ, aφ}, its 51.827° angle sits 0.93′ (0.015°) from the 51.843° slope implied by a seked of 5.5 palms — a close numerical match, not an exact identity — supplying the 1/64 that the Eye of Horus fractions leave missing."
 ---
 
 # The Golden Pi Triangle: How abc = 64 Completes the Eye of Horus
@@ -89,9 +89,10 @@ Great Pyramid face angle:        51.843°
 Difference:                       0.016°  (under one arcminute)
 ```
 
-The same triangle that resolves to **abc = 64** reproduces the Great Pyramid's
-**51.84°** face slope to within an arcminute. The geometry is not merely symbolic —
-it is the exact angle encoded in stone.
+The same triangle that resolves to **abc = 64** has its 51.827° angle sitting
+0.93′ (0.015°) from the 51.843° slope implied by a seked of 5.5 palms — a close
+numerical match, not an exact identity: 14/11 ≠ √φ, since 196/121 is rational and
+φ is not.
 
 ---
 
@@ -131,7 +132,7 @@ construction reaches the whole in one closed, irrational stroke.
 One right triangle links three independently-derived systems:
 
 ```
-Golden Pi (4/√φ)  ──►  pyramid face angle (51.84°)  ──►  abc = 64 = 2⁶
+Golden Pi (4/√φ)  ──►  pyramid face angle (51.843°, seked 5.5)  ──►  abc = 64 = 2⁶
         │                      │                            │
    φ-based circle         seked geometry            Eye of Horus's 64
 ```
