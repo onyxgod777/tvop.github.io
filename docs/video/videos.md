@@ -22,6 +22,7 @@ Golden Pi video content — proofs, visualizations, and explorations.
 - [Harry Lear — measuring Pi with Pi Tapes](https://www.youtube.com/@harrylear4007)
 - [Golden π = 4/√φ and the 432 Hz Connection](https://www.youtube.com/watch?v=eYpv1zHj9fg)
 - [Why 6/π² Is the Odds Two Random Integers Share No Factor](https://www.youtube.com/watch?v=wu0CEuwnnBU)
+- [Cauchy–Crofton: A Curve's Length Is Its Average Shadow](https://www.youtube.com/watch?v=dJYsE4xQdik)
 
 ## Interactive Tools
 
