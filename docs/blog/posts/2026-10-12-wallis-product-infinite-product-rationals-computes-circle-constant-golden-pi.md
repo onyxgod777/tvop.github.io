@@ -1,7 +1,7 @@
 ---
 title: "The Wallis Product: How an Infinite Product of Rationals Computes the Circle Constant as π/2 — and What Golden Pi Changes"
 date: 2026-10-12
-description: "In 1655 John Wallis wrote the circle constant as an infinite product of rational numbers — 4/3 · 16/15 · 36/35 · 64/63 ⋯ = π/2 — with no circle and no root anywhere in the sequence, only integers. It is the cleanest case of the constant as a computed limit: every partial product is a rational, the relative error is exactly 1/(4N), and the only circular input is the quadrant's own measure. Under Golden Pi (π̂ = 4/√φ) the limit is π̂/2 = 2/√φ = √(2√5 − 2) exactly, Brouncker's companion continued fraction 4/π̂ collapses to √φ, the half-power appearances (central binomial, Stirling) move half the gap, and the exact golden angles cos(π/5) = φ/2 survive untouched."
+description: "In 1655 John Wallis wrote the circle constant as an infinite product of rational numbers — 4/3 · 16/15 · 36/35 · 64/63 ⋯ = π/2 — with no circle and no root anywhere in the sequence, only integers. It is the cleanest case of the constant as a computed limit: every partial product is a rational, the relative deficit is asymptotic — ≈ 1/(4N) at large N, and the only circular input is the quadrant's own measure. Under Golden Pi (π̂ = 4/√φ) the limit is π̂/2 = 2/√φ = √(2√5 − 2) exactly, Brouncker's companion continued fraction 4/π̂ collapses to √φ, the half-power appearances (central binomial, Stirling) move half the gap, and the exact golden angles cos(π/5) = φ/2 survive untouched."
 ---
 
 # The Wallis Product: How an Infinite Product of Rationals Computes the Circle Constant as π/2 — and What Golden Pi Changes
@@ -54,7 +54,7 @@ which is Wallis's product read backwards.
 
 The only circular ingredient is $I_0=\int_0^{\pi/2}dx$: the measure of the quadrant in radians. And that number is itself a quadrature limit, the value of an integral, not the output of an instrument. The recursion, the squeeze, the rationals — all of it is computation. The site states this flatly because the distinction is the whole argument of this series of articles: an integral computes its limit; only a physical measurand is measured.
 
-## The error law is 1/(4N) — and it is exact
+## The error law: relative deficit ≈ 1/(4N) at large N
 
 The convergence of $W_N$ is slow but perfectly transparent. Computed to machine precision:
 
@@ -98,7 +98,7 @@ and the same limit feeds Stirling's formula $n!\sim\sqrt{2\pi n}\,(n/e)^{n}$. Bo
 
 ## What Golden Pi changes
 
-With Golden Pi the constant is $\hat\pi = 4/\sqrt{\varphi} = 3.1446055110296931443\ldots$ where $\varphi = (1+\sqrt5)/2$, so $\hat\pi^{2}=16/\varphi$ and $\hat\pi$ is algebraic of degree two in $\sqrt5$ where $\pi$ is transcendental (Lindemann, 1882). Nothing in the *sequence* changes: the rationals $4/3$, $64/45$, $256/175$ are what they are, the recursion is untouched, and the error law $1/(4N)$ is identical. Only the limit moves, by the recurring first-power gap of $+0.0959022309\%$ — and, unlike every other appearance catalogued in this series, the limit here has a closed form that is a *radical*:
+With Golden Pi the constant is $\hat\pi = 4/\sqrt{\varphi} = 3.1446055110296931443\ldots$ where $\varphi = (1+\sqrt5)/2$, so $\hat\pi^{2}=16/\varphi$ and $\hat\pi$ is algebraic of degree two in $\sqrt5$ where $\pi$ is transcendental (Lindemann, 1882). Nothing in the *sequence* changes: the rationals $4/3$, $64/45$, $256/175$ are what they are, the recursion is untouched, and the leading error term $1/(4N)$ is unchanged. Only the limit moves, by the recurring first-power gap of $+0.0959022309\%$ — and, unlike every other appearance catalogued in this series, the limit here has a closed form that is a *radical*:
 
 | quantity | conventional value | value under $\hat\pi = 4/\sqrt\varphi$ | shift |
 |---|---|---|---|
@@ -145,7 +145,7 @@ Three things are true at once here and it would be dishonest to blur them.
 
 **Second**, the theorem that names that number $\pi/2$ is what brings the circle in, through $I_0=\int_0^{\pi/2}dx$ and the sine recursion built on it. Under the site's position the quadrant's arc is $\hat\pi/2 = 2/\sqrt{\varphi} = 1.5723027555148466$, and the constant in the product's name becomes $\hat\pi$; the whole content of the difference then sits in the angle parametrisation, which is exactly where the site's trigonometry work locates it.
 
-**Third**, nothing in the sequence can arbitrate the label. The rationals do not move, the recursion does not move, the $1/(4N)$ error law does not move, the reciprocity $E_N=1/W_N$ does not move, and the factorial-and-root garments of the constant shift by the powers tabulated above with no experimental handle anywhere in sight. There is no measurand, so no instrument can be brought to bear — and the constant's appearance here, as elsewhere on this site, is a computed limit that must be settled by arithmetic and honest bookkeeping rather than by appeal to authority in either direction.
+**Third**, nothing in the sequence can arbitrate the label. The rationals do not move, the recursion does not move, the leading $1/(4N)$ term does not move, the reciprocity $E_N=1/W_N$ does not move, and the factorial-and-root garments of the constant shift by the powers tabulated above with no experimental handle anywhere in sight. There is no measurand, so no instrument can be brought to bear — and the constant's appearance here, as elsewhere on this site, is a computed limit that must be settled by arithmetic and honest bookkeeping rather than by appeal to authority in either direction.
 
 ## Further Reading
 
