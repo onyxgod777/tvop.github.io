@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://pi.thealpha-secret.xyz/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://pi.thealpha-secret.xyz/about/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -882,7 +886,7 @@
   </url>
   <url>
     <loc>https://pi.thealpha-secret.xyz/calculator/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-07-24</lastmod>
   </url>
   <url>
     <loc>https://pi.thealpha-secret.xyz/evidence/ancient-knowledge/</loc>
@@ -898,7 +902,7 @@
   </url>
   <url>
     <loc>https://pi.thealpha-secret.xyz/gallery/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-09-21</lastmod>
   </url>
   <url>
     <loc>https://pi.thealpha-secret.xyz/golden-pi/kepler-circle-square/</loc>
@@ -942,7 +946,7 @@
   </url>
   <url>
     <loc>https://pi.thealpha-secret.xyz/news/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://pi.thealpha-secret.xyz/resources/bibliography/</loc>
