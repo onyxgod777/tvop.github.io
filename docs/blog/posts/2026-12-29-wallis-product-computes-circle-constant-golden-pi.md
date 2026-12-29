@@ -82,7 +82,7 @@ so the relative shortfall is about 1/(4n). That is an asymptotic statement, not 
 
 1/(4n) − 5/(32n²)
 
-is much closer: at n = 10 the relative shortfall is 0.02351955, while 1/(4n) gives 0.025 and the two-term form gives 0.0234375. The simple form agrees to eight decimal places only from n ≈ 5,590; at n = 1,000 it is good to about seven.
+is much closer: at n = 10 the relative shortfall is 0.02351955, while 1/(4n) gives 0.025 and the two-term form gives 0.0234375. The simple form agrees to eight decimal places only from n ≈ 5,590; at n = 1,000 it agrees to four (0.0002498438 against 0.0002500000).
 
 The table in the previous section is the practical answer. If the post prints a small-n shortfall, it should print the computed value, not the expansion; the expansion belongs in the prose as the large-n description.
 
