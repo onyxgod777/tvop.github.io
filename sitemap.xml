@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://pi.thealpha-secret.xyz/</loc>
@@ -956,4 +956,4 @@
     <loc>https://pi.thealpha-secret.xyz/video/videos/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
-</urlset>
+<url><loc>https://pi.thealpha-secret.xyz/blog/posts/2026-12-30-densest-packing-hexagonal-circle-density-golden-pi/</loc><lastmod>2026-12-30</lastmod></url></urlset>
