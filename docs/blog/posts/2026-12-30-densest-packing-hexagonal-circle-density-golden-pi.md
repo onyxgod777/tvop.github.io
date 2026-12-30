@@ -20,17 +20,17 @@ Boundary effects dominate small cases, and this is the first thing a table of pa
 
 | cluster rings m | circles N | density |
 |---|---|---|
-| 1 | 7 | 0.836499253418285 |
-| 2 | 19 | 0.850021972949292 |
-| 4 | 61 | 0.869335785954257 |
-| 8 | 217 | 0.885020085691662 |
-| 20 | 1261 | 0.897257251152504 |
-| 100 | 30301 | 0.904865162135360 |
+| 1 | 7 | 0.861253107794733 |
+| 2 | 19 | 0.868717144364267 |
+| 4 | 61 | 0.881420753766428 |
+| 8 | 217 | 0.892020158567377 |
+| 20 | 1261 | 0.900338894752151 |
+| 100 | 30301 | 0.905515542359698 |
 | limit | — | 0.906899682117109 |
 
-Every entry is below the limit and the sequence rises. At m = 100 the cluster holds 30,301 circles and is still about 0.22% short. A reader who stops at the small rows would wrongly conclude that the hexagonal packing covers less than nine-tenths of the plane; a reader who stops at the limit would be quoting a value the finite clusters have not reached. Both are true of their own objects. The infinite packing is the object the theorem is about.
+Every entry is below the limit and the sequence rises. At m = 100 the cluster holds 30,301 circles and is still about 0.15% short. A reader who stops at the small rows would wrongly conclude that the hexagonal packing covers less than nine-tenths of the plane; a reader who stops at the limit would be quoting a value the finite clusters have not reached. Both are true of their own objects. The infinite packing is the object the theorem is about.
 
-The square lattice is the natural comparison, and it is worth one row of its own: a square cluster of the same kind reaches 0.785981807478 at 289 circles against a limit of π/4 = 0.785398163397448. The hexagonal arrangement beats it by about 0.12 in absolute density, a gap that no boundary correction explains and that the proof below accounts for exactly.
+The square lattice is the natural comparison, and it is worth one row of its own: a 17×17 square cluster of 289 circles stands at exactly π/4 = 0.785398163397448, because its inflated hull has area 4Nr² = 1156r² and 289/1156 = 1/4. The hexagonal arrangement beats it by about 0.12 in absolute density, a gap that no boundary correction explains and that the proof below accounts for exactly.
 
 ## Where π enters — once
 
@@ -74,7 +74,7 @@ Start with any packing and add circles wherever there is room, until the packing
 
 Two lemmas do the rest.
 
-**Lemma 1.** In any Delaunay triangle of a saturated packing, the largest angle B satisfies 60° ≤ B < 120°. The lower bound is immediate, since the three angles sum to 180° and B is the largest. For the upper bound, suppose B ≥ 120°. Let A be the smallest angle, so A ≤ 60° and sin A ≤ 1/2. By the sine law, 2R = (side opposite A)/sin A, and that side is a distance between two centres, hence at least 2r; with r = 1, 2R ≥ 2/sin A ≥ 4, so R ≥ 2. The circumcentre is therefore at distance at least 2 from all three vertices, which means a new unit circle centred there would not overlap any of the three. That contradicts saturation. Hence B < 120°.
+**Lemma 1.** In any Delaunay triangle of a saturated packing, the largest angle B satisfies 60° ≤ B < 120°. The lower bound is immediate, since the three angles sum to 180° and B is the largest. For the upper bound, suppose B ≥ 120°. Let A be the smallest angle, so A ≤ 60° and sin A ≤ 1/2. By the sine law, 2R = (side opposite A)/sin A, and that side is a distance between two centres, hence at least 2r; with r = 1, 2R ≥ 2/sin A ≥ 4, so R ≥ 2. The circumcentre is therefore at distance at least 2 from all three vertices, and because the Delaunay circumcircle is empty of every other centre, a new unit circle centred there would not overlap any circle in the packing. That contradicts saturation. Hence B < 120°.
 
 **Lemma 2.** Any such triangle has area at least √3. Its area is ½·AB·BC·sin B, where AB and BC are the two sides adjacent to B; both are distances between centres, so both are at least 2. And sin B ≥ sin 60° = √3/2, because B lies in [60°, 120°) where sine is at least its value at 60°. Therefore area ≥ ½·2·2·√3/2 = √3.
 
@@ -100,7 +100,7 @@ It is worth being precise about what the theorem does and does not say. It says 
 
 ## The honeycomb is a different question
 
-The honeycomb conjecture is often mentioned in the same breath, and it is not the same problem. It asks for the tiling of the plane by regions of equal area that minimises the total perimeter — the question a soap bubble cluster answers — and its solution is that the regular hexagon is the most efficient cell. Thomas Hales announced the proof in 1999 and published it in 2001; a machine-checked formal verification was completed in 2014. The circle-packing theorem is about area coverage by disks; the honeycomb theorem is about perimeter per area in a tiling. They share the hexagon and the number √3, and they do not share a statement.
+The honeycomb conjecture is often mentioned in the same breath, and it is not the same problem. It asks for the tiling of the plane by regions of equal area that minimises the total perimeter — the question a soap bubble cluster answers — and its solution is that the regular hexagon is the most efficient cell. Thomas Hales announced the proof in 1999 and published it in 2001; the machine-checked Flyspeck verification completed in 2014 belongs to his separate proof of the Kepler conjecture, not to this one. The circle-packing theorem is about area coverage by disks; the honeycomb theorem is about perimeter per area in a tiling. They share the hexagon and the number √3, and they do not share a statement.
 
 For a regular hexagon of side s, the area is (3√3/2)s² and the perimeter is 6s, so the perimeter-to-area ratio is 4/(√3 s). The circumradius-to-inradius ratio of the same hexagon is 2/√3 = 1.154700538379251529018297561004, which is a shape constant, not a density. And the ratio of the hexagon's circumcircle to the hexagon itself, for unit side, is π/(3√3/2) = 2π/(3√3) = 1.2091995761561452 — the covering density again, appearing here as a geometric ratio. That coincidence is exact, not approximate, and it is a good reminder that the same algebraic form can be a covering density in one context and a ratio of circumferences in another.
 
